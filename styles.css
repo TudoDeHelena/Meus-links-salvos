@@ -1,0 +1,123 @@
+:root {
+  --spacing: 1rem;
+}
+
+body {
+  min-height: 100vh;
+}
+
+nav {
+  border-bottom: 1px solid var(--muted-border-color);
+}
+
+main {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.card {
+  padding: 1.25rem;
+  border: 1px solid var(--muted-border-color);
+  border-radius: 14px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-title h2 {
+  margin: 0;
+}
+
+#clearAllButton {
+  width: auto;
+  padding: 0.4rem 0.8rem;
+}
+
+dialog article {
+  max-width: 520px;
+}
+
+dialog header h3 {
+  margin-bottom: 0;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.category {
+  margin-top: 1.25rem;
+}
+
+.category h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: var(--muted-color);
+}
+
+.link-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.75rem;
+  border: 1px solid var(--muted-border-color);
+  border-radius: 12px;
+  margin-bottom: 0.75rem;
+}
+
+.link-info strong {
+  display: block;
+}
+
+.link-info small {
+  color: var(--muted-color);
+  word-break: break-all;
+}
+
+.link-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.link-actions a,
+.link-actions button {
+  margin: 0;
+  padding: 0.4rem 0.7rem;
+  width: auto;
+}
+
+.empty-message {
+  color: var(--muted-color);
+  margin-top: 1rem;
+}
+
+@media (max-width: 640px) {
+  nav.container-fluid {
+    gap: 0.5rem;
+  }
+
+  .section-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .link-item {
+    grid-template-columns: 1fr;
+  }
+
+  .link-actions {
+    width: 100%;
+  }
+
+  .link-actions a,
+  .link-actions button {
+    flex: 1;
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#111827"/>
+  <path d="M180 270c-28 0-50-22-50-50s22-50 50-50h70v44h-70c-4 0-6 2-6 6s2 6 6 6h70v44h-70z" fill="#ffffff"/>
+  <path d="M262 270v-44h70c4 0 6-2 6-6s-2-6-6-6h-70v-44h70c28 0 50 22 50 50s-22 50-50 50h-70z" fill="#ffffff"/>
+  <rect x="210" y="234" width="92" height="44" rx="22" fill="#ffffff"/>
+  <text x="256" y="370" text-anchor="middle" font-size="54" font-family="Arial, sans-serif" font-weight="700" fill="#ffffff">LINKS</text>
+</svg>

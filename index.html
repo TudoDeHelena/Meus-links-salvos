@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Meus Links</title>
+
+  <meta name="theme-color" content="#111827" />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <nav class="container-fluid">
+    <ul>
+      <li><strong>Meus Links</strong></li>
+    </ul>
+    <ul>
+      <li><a href="#" id="openAddModal">Adicionar</a></li>
+      <li><a href="#salvos">Salvos</a></li>
+      <li><a href="#" role="button" id="installButton">Instalar</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section id="salvos" class="card">
+      <div class="section-title">
+        <h2>Links salvos</h2>
+        <button id="clearAllButton" class="secondary outline">Limpar</button>
+      </div>
+
+      <div id="linksList"></div>
+
+      <p id="emptyMessage" class="empty-message">
+        Nenhum link salvo.
+      </p>
+    </section>
+  </main>
+
+  <dialog id="addLinkModal">
+    <article>
+      <header>
+        <button aria-label="Fechar" rel="prev" id="closeAddModal"></button>
+        <h3>Adicionar link</h3>
+      </header>
+
+      <form id="linkForm">
+        <input
+          type="text"
+          id="linkName"
+          placeholder="Nome do link"
+          required
+        />
+
+        <input
+          type="url"
+          id="linkUrl"
+          placeholder="Cole o link aqui"
+          required
+        />
+
+        <input
+          type="text"
+          id="linkCategory"
+          placeholder="Categoria opcional"
+        />
+
+        <button type="submit">Salvar</button>
+      </form>
+    </article>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
